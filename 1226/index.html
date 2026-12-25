@@ -48,7 +48,7 @@ h2.title .hl-lav{background:linear-gradient(transparent 60%,var(--lav-l) 60%);pa
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;flex:1;min-height:0}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;flex:1;min-height:0}
 .card{background:var(--paper);border-radius:32px;padding:34px 42px;box-shadow:0 8px 0 rgba(54,70,90,.045),0 16px 36px rgba(54,70,90,.075);border:3px solid #F1EAD8;display:flex;flex-direction:column;justify-content:center}
-.card.top{justify-content:center}
+.card.top{justify-content:flex-start;padding-top:38px}
 .card.sky{background:var(--sky-xl);border-color:var(--sky-l)}
 .card.mint{background:var(--mint-xl);border-color:var(--mint-l)}
 .card.butter{background:var(--butter-xl);border-color:var(--butter-l)}
@@ -99,7 +99,7 @@ ul.b.lg li::before{width:20px;height:20px;top:.45em}
 .agenda{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-right:230px;flex:1}
 .agenda .card{flex-direction:row;gap:28px;align-items:center;justify-content:flex-start;padding:40px 42px}
 .num{font-size:54px;font-weight:700;line-height:1;width:96px;height:96px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff}
-.agenda h3{font-size:44px;margin-bottom:12px}
+.agenda h3{font-size:38px;margin-bottom:12px;white-space:nowrap}
 .agenda p{font-family:var(--body);font-size:33px;color:var(--ink2);line-height:1.5}
 .agenda .pg-chip{display:inline-block;margin-top:14px;font-size:26px;font-family:var(--body);font-weight:700;padding:6px 20px;border-radius:999px;background:rgba(255,255,255,.9);color:var(--ink)}
 /* APA & Meta */
@@ -422,31 +422,30 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
   <div class="footer">文獻二｜黃彩婷（2024）</div>
 </section>
 
-<!-- 11 Paper 2 LD Definition (Dedicated full-canvas slide!) -->
+<!-- 11 Paper 2 LD Definition (Dedicated full-canvas slide - updated to 115.04.01 amended law!) -->
 <section class="slide" data-title="文獻二：名詞核心｜學習障礙的定義">
-  <div class="kicker mint">文獻二｜名詞核心</div>
+  <div class="kicker mint">文獻二｜名詞核心（115 年最新修法）</div>
   <h2 class="title">什麼是<span class="hl-mint">學習障礙（Learning Disability）</span>？</h2>
   <div class="grid2">
     <div class="card butter top">
-      <span class="chip" style="background:var(--butter)">概念定義</span>
+      <span class="chip" style="background:var(--butter)">概念定義｜第 11 條第 1 項</span>
       <h3>神經心理功能異常所致之學習困難</h3>
-      <ul class="b lg yellow">
-        <li>因<span class="mk">神經心理功能異常</span>，顯現出注意、記憶、理解、知覺、知覺動作、推理等能力問題</li>
-        <li>導致在<span class="mk">聽、說、讀、寫、算</span>等學習上有顯著困難</li>
-        <li><b>排除條款</b>：非因感官、智能、情緒障礙，或文化刺激不足、教學不當等環境因素直接造成</li>
+      <ul class="b yellow">
+        <li>因注意、記憶、理解、知覺、知覺動作、推理等<span class="mk">神經心理功能異常</span>，致<span class="mk">聽、說、讀、寫或算</span>等學習有顯著困難</li>
+        <li><b>排除條款（新修）</b>：非因感官損傷、智能障礙、情緒行為障礙等個人因素，或<span class="mk">語言</span>、文化刺激不足、教學不當等環境因素直接造成</li>
       </ul>
     </div>
     <div class="card mint top">
-      <span class="chip" style="background:var(--mint)">法定鑑定基準</span>
+      <span class="chip" style="background:var(--mint)">法定鑑定基準｜第 11 條第 2 項</span>
       <h3>三項必要條件（鑑輔會鑑定）</h3>
-      <ul class="b lg mint">
+      <ul class="b mint">
         <li>① <span class="mk-mint">智力正常</span>或在正常程度以上</li>
-        <li>② <span class="mk-mint">個人內在能力有顯著差異</span>（優勢與弱勢落差明顯）</li>
-        <li>③ 於聽覺理解、口語表達、識字、閱讀理解、書寫、數學運算等表現有顯著困難，且<span class="mk-mint">經一般教育介入仍難有效改善</span></li>
+        <li>② <span class="mk-mint">個人內在能力有顯著差異</span>，在聽覺理解、口語表達、識字、閱讀理解、<span class="mk-mint">寫字、書寫表達</span>或數學運算等基本學業能力<span class="mk-mint">顯著低於年級水準</span></li>
+        <li>③ 前款基本學業能力顯著低於年級水準，經由一般教育所提供之<span class="mk-mint">有效介入仍無明顯改善</span></li>
       </ul>
     </div>
   </div>
-  <div class="footer">資料來源：教育部《身心障礙及資賦優異學生鑑定辦法》（引自黃彩婷，2024，第 5–6 頁）</div>
+  <div class="footer">資料來源：教育部《特殊教育學生及幼兒鑑定辦法》第 11 條（115.04.01 修正發布，115.08.01 施行；更新黃彩婷 2024 所引舊條文）</div>
 </section>
 
 <!-- 12 Paper 2 RQ Part 1 (Q1-Q5) -->
@@ -504,7 +503,7 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
   <div class="grid3">
     <div class="card sky top">
       <span class="chip" style="background:var(--sky)">第一節</span>
-      <h3 style="font-size:36px">第二語言習得理論與雙語教育的內涵</h3>
+      <h3 style="font-size:36px;min-height:94px;align-items:flex-start">第二語言習得理論與雙語教育的內涵</h3>
       <ul class="b md">
         <li><b>壹、二語習得理論</b>：先天論、環境論、互動論</li>
         <li><b>貳、學習環境與語境</b>對二語習得之影響</li>
@@ -513,7 +512,7 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
     </div>
     <div class="card mint top">
       <span class="chip" style="background:var(--mint)">第二節</span>
-      <h3 style="font-size:36px">學習障礙學生之教學</h3>
+      <h3 style="font-size:36px;min-height:94px;align-items:flex-start">學習障礙學生之教學</h3>
       <ul class="b md mint">
         <li><b>壹、學障意涵</b>：IDEA、NJCLD、DSM-V、臺灣鑑定辦法</li>
         <li><b>貳、特徵與困難</b>：發展性（注意／知動／記憶）、學業性（讀寫／口語／數學）</li>
@@ -522,7 +521,7 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
     </div>
     <div class="card butter top">
       <span class="chip" style="background:var(--butter)">第三節</span>
-      <h3 style="font-size:36px">雙語教育與特教生的相關研究</h3>
+      <h3 style="font-size:36px;min-height:94px;align-items:flex-start">雙語教育與特教生的相關研究</h3>
       <ul class="b md yellow">
         <li><b>壹、學習障礙</b>：含不同母語讀寫障礙學生之英語學習</li>
         <li><b>貳、其他障礙類別</b>：自閉症、唐氏症、智能障礙研究</li>
@@ -699,7 +698,7 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
         <h3 style="font-size:37px">直指特教現場與教材支持缺口</h3>
         <ul class="b md mint">
           <li>聚焦同一群體：<span class="mk-mint">讀寫／閱讀／識字困難</span>之學障生</li>
-          <li>回應現場痛點：多模態、科技輔具與差異化教材急需到位</li>
+          <li>回應現場困境：多模態、科技輔具與差異化教材急需到位</li>
           <li>強化特教教師在教材設計與教學調適中的專業主動角色</li>
         </ul>
       </div>
@@ -788,11 +787,11 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
 <!-- 23 Future Thesis Link 4: Huang Insight 2/2 (Full-canvas!) -->
 <section class="slide" data-title="未來論文連結④ 黃彩婷啟發（2/2）">
   <div class="kicker lav">未來碩士論文連結 ④｜來自黃彩婷（2024）的啟發（2/2）</div>
-  <h2 class="title">破解教材痛點：<span class="hl">特教教師 × 生成式 AI</span> 補位研發</h2>
+  <h2 class="title">破解教材困境：<span class="hl">特教教師 × 生成式 AI</span> 補位研發</h2>
   <div class="fill">
     <div class="grid2">
       <div class="card blush top" style="padding:40px 44px">
-        <span class="chip" style="background:var(--blush)">現場痛點（黃彩婷，2024）</span>
+        <span class="chip" style="background:var(--blush)">現場困境（黃彩婷，2024）</span>
         <h3 style="font-size:41px">差異化教材未到位、教師負擔沉重</h3>
         <ul class="b lg pink">
           <li>現場教師自編差異化教材<span class="mk-pink">極度耗時</span>，且缺乏系統性品質把關</li>
@@ -801,7 +800,7 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
         </ul>
       </div>
       <div class="card butter top" style="padding:40px 44px">
-        <span class="chip" style="background:var(--butter)">本研究解方（HanziBuilder）</span>
+        <span class="chip" style="background:var(--butter)">本研究如何解決（HanziBuilder）</span>
         <h3 style="font-size:41px">AI 加速產出 × 特教專業把關</h3>
         <ul class="b lg yellow">
           <li>以<span class="mk">生成式 AI 協作</span>快速生成多感官、差異化漢字識寫字教材雛形</li>
@@ -823,7 +822,7 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
     <div class="grid3">
       <div class="card sky top" style="padding:34px 34px">
         <span class="chip" style="background:var(--sky)">視角 1｜互動湧現</span>
-        <h3 style="font-size:37px">動能非天生，而是環境鷹架催化</h3>
+        <h3 style="font-size:33px">動能非天生，而是環境鷹架催化</h3>
         <ul class="b md">
           <li>CDST 指出語言學習自主動能源自<span class="mk-sky">學習者 × 環境 × 工具</span>的動態互動</li>
           <li>Peter 的高動能來自母親陪伴與「一雙筷子」的正向成就循環</li>
@@ -831,7 +830,7 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
       </div>
       <div class="card mint top" style="padding:34px 34px">
         <span class="chip" style="background:var(--mint)">視角 2｜微成就階梯</span>
-        <h3 style="font-size:37px">破解學障生的習得無助感</h3>
+        <h3 style="font-size:33px">破解學障生的習得無助感</h3>
         <ul class="b md mint">
           <li>學障生常因長期識字挫敗而退縮</li>
           <li>HanziBuilder 設計重視<span class="mk-mint">可達成的微成就階梯</span>與趣味互動，讓孩子感受<span class="mk">「我做得到」</span></li>
@@ -839,7 +838,7 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
       </div>
       <div class="card butter top" style="padding:34px 34px">
         <span class="chip" style="background:var(--butter)">視角 3｜母語文化自信</span>
-        <h3 style="font-size:37px">回歸語文工具性與生活趣味</h3>
+        <h3 style="font-size:33px">回歸語文工具性與生活趣味</h3>
         <ul class="b md yellow">
           <li>借鏡羅峻豐對<span class="mk">文化失根與輕視母語</span>的警訊</li>
           <li>讓漢字識寫連結<span class="mk">造字邏輯、生活語境與文化故事</span>，而非機械重複抄寫</li>
@@ -951,7 +950,7 @@ body.export #ui,body.export #progress,body.export #notesbar,body.export #overvie
 
 <script>
 (function(){
-  const NOTES = [{"title": "封面", "note": "開場自我介紹（南臺科大教經所林宛儀）。今天導讀兩篇臺灣本土雙語教育碩士論文：羅峻豐（2022）探討學習者自主動能，黃彩婷（2024）探討普特教師與學障生的雙語融合現場，最後結合語言學習課綱，連結我自己的碩士論文研究方向。"}, {"title": "報告大綱", "note": "報告分四大部分：文獻一羅峻豐（P.3–9）、文獻二黃彩婷（P.10–18）、兩篇綜合比較（P.19），以及與課綱及我未來碩士論文 HanziBuilder 的深層連結與 Q&A（P.20–26）。"}, {"title": "文獻一：基本資料與 APA 7", "note": "第一篇為羅峻豐（2022）政大英語教學碩專班碩士論文，指導教授招靜琪博士。APA 7 中文碩論格式：粗體篇名、〔碩士論文，國立政治大學〕、臺灣博碩士論文知識加值系統，並附 DOI。"}, {"title": "文獻一：研究背景與研究問題", "note": "臺灣學生學英文多年卻對口說缺乏自信，過去 LLA 研究多聚焦出國留學。但本土仍有未旅外卻英語極流利的學習者。兩題研究問題聚焦 Peter 的 EFL 學習歷程，以及自主動能扮演的角色與因應障礙方式。"}, {"title": "文獻一：第二章文獻探討次標題", "note": "第二章分三節：臺灣英語教育政策演進（1949 到 2018 雙語藍圖與 108 課綱）、語言學習自主動能（社會文化觀、van Lier 三核心、Larsen-Freeman CDST 七大特質），以及 EFL 國家英語政策下的 LLA 實徵研究。"}, {"title": "文獻一：研究方法", "note": "採質性個案研究，於中部公立國中歷時 12 個月密切互動。透過四種多元來源（1 筆口語敘事、4 筆半結構訪談、2 次非正式談話、2 次課堂觀察）蒐集資料，以 Braun & Clarke 主題分析六步驟搭配三角檢證與成員檢核確保信實度。"}, {"title": "文獻一：研究對象", "note": "核心個案 Peter 是 12 歲中部公立國中音樂班學生（主修二胡），雖具美國居留權但 5 個月大返臺，全程就讀臺灣公立學校，卻獲臺中市英語作文與演講雙料第二名。另訪談母親 Peggy、姊姊 Erika 與英語師 Christina 共 3 位重要他人。"}, {"title": "文獻一：研究結果① LLA 三大特徵", "note": "Peter 從學齡前到國中 LLA 始終維持高點：視英文為使用工具而非考科、藉英文閱讀建立自信、面對國中考試導向仍堅守廣泛閱讀。關鍵在於家庭教育與母親陪伴共讀（如「一雙筷子」獎勵自讀 20 本英文書），呼應 CDST 七特質。"}, {"title": "文獻一：研究結果② 政策警訊與建議", "note": "作者提出重要警訊：Peter 過度推崇西方體制，反而輕視中文母語與本土英語教學。建議建立「親師生鐵三角」，鼓勵家長陪伴共讀、學生廣泛閱讀、教師回歸溝通本質，並由學校與教育部營造自然英語環境及檢討考招制度。"}, {"title": "文獻二：基本資料與 APA 7", "note": "第二篇為黃彩婷（2024）臺師大特殊教育學系碩士論文，指導教授張千惠博士，共 281 頁。APA 7 格式採粗體篇名、〔碩士論文，國立臺灣師範大學〕、臺灣博碩士論文知識加值系統與 DOI。"}, {"title": "文獻二：名詞核心｜學習障礙的定義", "note": "依據教育部《身心障礙及資賦優異學生鑑定辦法》（黃彩婷，2024，第 5–6 頁）：學習障礙因神經心理功能異常致聽說讀寫算顯著困難，非感官、智能、情緒或環境因素直接造成；鑑定基準強調智力正常以上、個人內在能力顯著差異，且經一般教育介入仍難有效改善。"}, {"title": "文獻二：研究動機與研究問題（Q1–Q5）", "note": "學障占全臺身障生 43.6% 占比最高且多在普通班，但國內缺乏雙語實徵研究。前五題研究問題聚焦普教、特教與學障生三方的「雙語課堂學習情形」（Q1–Q3）與普特教師的「輔導策略」（Q4–Q5）。"}, {"title": "文獻二：研究問題（Q6–Q8）", "note": "後三題研究問題進一步深入情感與態度層面：探討學障生本人在雙語環境中的學習感受（Q6），以及普教教師與特教教師對學障生接受雙語教育的感受與建議（Q7–Q8）。"}, {"title": "文獻二：第二章文獻探討次標題", "note": "第二章分三節：二語習得理論與雙語教育內涵（含跨語言、多模態、鷹架與 CIRN 本土模式）、學習障礙學生之教學（定義、特徵困難與差異化／多感官／科技輔助等策略）、以及雙語教育與特教生相關研究（學障與其他障別、12 項輔助策略與 MAPP 策略）。"}, {"title": "文獻二：研究方法與信實度", "note": "採質性一對一半結構深度訪談（立意取樣＋滾雪球取樣），皆以國語進行並雙重錄音，搭配訪談札記與研究日誌。以鈕文英開放／焦點／主題三階段編碼，依 Lincoln & Guba 四指標執行六項信實度檢核，並通過倫理審查（202312HS001）。"}, {"title": "文獻二：研究對象（共 15 名）", "note": "共訪談 15 名參與者，三方各 5 名：普教雙語師 5 名來自 3 國小 2 國中（北 4 東 1），特教師 5 名與該 5 校對應，學障生 5 名來自其中 3 校（小四至國九），亞型全屬語文讀寫、閱讀與識字困難。"}, {"title": "文獻二：研究結果① 學習情形與輔導策略", "note": "學障生在低文字量藝能課表現積極，文字量大的學科挑戰高，進度快未即時翻譯時易走神，遇困難最依賴同儕。有效輔導策略包含多模態＋平板科技、差異化與鷹架、個別指導與多元／替代評量，以及資源教師、協同諮詢、合作問題解決三種普特合作模式。"}, {"title": "文獻二：研究結果② 師生感受與現場困境", "note": "學障生對雙語課整體正向、喜愛平板與有趣活動，但英語動機低且非常害怕個別點名提問。普特教師態度積極，但面臨 5 校僅 1 校邀特教共備（多數為局外人）、政策與評量模糊、雙語教材未到位，以及英文補救「灰色地帶」等困境。"}, {"title": "兩篇文獻綜合比較", "note": "羅峻豐（2022）為微觀單一個案、聚焦高英語流利者的自主動能與家庭鷹架；黃彩婷（2024）為三方多視角訪談、聚焦融合班語文型學障生。兩篇共同指向：語言學習成敗取決於環境鷹架、互動支持與適配教材。"}, {"title": "未來論文連結① 研究定位", "note": "連結我自身的碩士論文方向：身為國小資源班特教教師，擬採行動研究，探討「特教教師與生成式 AI 協作開發多感官漢字識寫字教材（HanziBuilder）」的設計與修正歷程，由兩篇文獻從特教需求與自主動能兩端支撐。"}, {"title": "未來論文連結② 語言學習的課綱", "note": "呈現 108 課綱語文領域（國語文、英語文）與《十二年國教特殊教育課程實施規範》四大向度調整。現場報告時可點擊下方「課綱串聯兩篇文獻與本研究」框框，展開滿版單獨聚焦向老師與同學說明核心串聯。"}, {"title": "未來論文連結③ 黃彩婷啟發（1/2）", "note": "黃彩婷（2024）前兩大直接啟發：一是學障生讀寫／識字亞型與母語讀寫地基（Cummins 觀點），國小穩固漢字識寫是面對多語環境的基石；二是證實多模態、平板輔具與步驟化鷹架能有效降低焦慮，呼應 HanziBuilder 設計。"}, {"title": "未來論文連結④ 黃彩婷啟發（2/2）", "note": "黃彩婷（2024）第三大啟發：直擊現場自編差異化教材耗時、品質把關難與特教工作量重的痛點。透過生成式 AI 協作加速客製化產出，並保留特教教師的專業審查與迭代修正，讓特教教師從「局外人」轉化為「教材共創與專業顧問」。"}, {"title": "未來論文連結⑤ 羅峻豐啟發（1/2）", "note": "羅峻豐（2022）在理論與教材設計上的啟發：CDST 指出動能是互動湧現而非天生，因此 HanziBuilder 應設計可達成的「微成就階梯」破解習得無助感，並借鏡母語文化根基提醒，讓漢字識寫連結生活語境與趣味。"}, {"title": "未來論文連結⑥ 羅峻豐啟發（2/2）", "note": "羅峻豐（2022）在行動研究方法論上的借鏡：以時間軸歷程分析系統記錄 HanziBuilder 各版次設計、AI 提示詞調校與教師專業修正軌跡；運用 Braun & Clarke 主題分析六步驟提煉人機協作原則；並以三角檢證、同儕檢核與研究日誌把關信實度。"}, {"title": "結語與 Q&A", "note": "總結今天兩篇文獻：好的雙語與語文教育，既要點燃學習者的自主動能，更要為需要支持的學習障礙孩子搭起多感官的學習鷹架。謝謝聆聽，歡迎提問與指教！"}];
+  const NOTES = [{"title": "封面", "note": "開場自我介紹（南臺科大教經所林宛儀）。今天導讀兩篇臺灣本土雙語教育碩士論文：羅峻豐（2022）探討學習者自主動能，黃彩婷（2024）探討普特教師與學障生的雙語融合現場，最後結合語言學習課綱，連結我自己的碩士論文研究方向。"}, {"title": "報告大綱", "note": "報告分四大部分：文獻一羅峻豐（P.3–9）、文獻二黃彩婷（P.10–18）、兩篇綜合比較（P.19），以及與課綱及我未來碩士論文 HanziBuilder 的深層連結與 Q&A（P.20–26）。"}, {"title": "文獻一：基本資料與 APA 7", "note": "第一篇為羅峻豐（2022）政大英語教學碩專班碩士論文，指導教授招靜琪博士。APA 7 中文碩論格式：粗體篇名、〔碩士論文，國立政治大學〕、臺灣博碩士論文知識加值系統，並附 DOI。"}, {"title": "文獻一：研究背景與研究問題", "note": "臺灣學生學英文多年卻對口說缺乏自信，過去 LLA 研究多聚焦出國留學。但本土仍有未旅外卻英語極流利的學習者。兩題研究問題聚焦 Peter 的 EFL 學習歷程，以及自主動能扮演的角色與因應障礙方式。"}, {"title": "文獻一：第二章文獻探討次標題", "note": "第二章分三節：臺灣英語教育政策演進（1949 到 2018 雙語藍圖與 108 課綱）、語言學習自主動能（社會文化觀、van Lier 三核心、Larsen-Freeman CDST 七大特質），以及 EFL 國家英語政策下的 LLA 實徵研究。"}, {"title": "文獻一：研究方法", "note": "採質性個案研究，於中部公立國中歷時 12 個月密切互動。透過四種多元來源（1 筆口語敘事、4 筆半結構訪談、2 次非正式談話、2 次課堂觀察）蒐集資料，以 Braun & Clarke 主題分析六步驟搭配三角檢證與成員檢核確保信實度。"}, {"title": "文獻一：研究對象", "note": "核心個案 Peter 是 12 歲中部公立國中音樂班學生（主修二胡），雖具美國居留權但 5 個月大返臺，全程就讀臺灣公立學校，卻獲臺中市英語作文與演講雙料第二名。另訪談母親 Peggy、姊姊 Erika 與英語師 Christina 共 3 位重要他人。"}, {"title": "文獻一：研究結果① LLA 三大特徵", "note": "Peter 從學齡前到國中 LLA 始終維持高點：視英文為使用工具而非考科、藉英文閱讀建立自信、面對國中考試導向仍堅守廣泛閱讀。關鍵在於家庭教育與母親陪伴共讀（如「一雙筷子」獎勵自讀 20 本英文書），呼應 CDST 七特質。"}, {"title": "文獻一：研究結果② 政策警訊與建議", "note": "作者提出重要警訊：Peter 過度推崇西方體制，反而輕視中文母語與本土英語教學。建議建立「親師生鐵三角」，鼓勵家長陪伴共讀、學生廣泛閱讀、教師回歸溝通本質，並由學校與教育部營造自然英語環境及檢討考招制度。"}, {"title": "文獻二：基本資料與 APA 7", "note": "第二篇為黃彩婷（2024）臺師大特殊教育學系碩士論文，指導教授張千惠博士，共 281 頁。APA 7 格式採粗體篇名、〔碩士論文，國立臺灣師範大學〕、臺灣博碩士論文知識加值系統與 DOI。"}, {"title": "文獻二：名詞核心｜學習障礙的定義", "note": "依據教育部最新修正之《特殊教育學生及幼兒鑑定辦法》第 11 條（115 年 4 月 1 日修正發布、115 年 8 月 1 日施行，更新黃彩婷 2024 所引舊條文）：學習障礙指注意、記憶、理解、知覺、知覺動作、推理等神經心理功能異常致聽說讀寫算顯著困難，排除條款新增「語言」等環境因素；法定三項鑑定基準為智力正常以上、個人內在能力顯著差異且基本學業能力（含寫字、書寫表達等）顯著低於年級水準，及經一般教育有效介入仍無明顯改善。"}, {"title": "文獻二：研究動機與研究問題（Q1–Q5）", "note": "學障占全臺身障生 43.6% 占比最高且多在普通班，但國內缺乏雙語實徵研究。前五題研究問題聚焦普教、特教與學障生三方的「雙語課堂學習情形」（Q1–Q3）與普特教師的「輔導策略」（Q4–Q5）。"}, {"title": "文獻二：研究問題（Q6–Q8）", "note": "後三題研究問題進一步深入情感與態度層面：探討學障生本人在雙語環境中的學習感受（Q6），以及普教教師與特教教師對學障生接受雙語教育的感受與建議（Q7–Q8）。"}, {"title": "文獻二：第二章文獻探討次標題", "note": "第二章分三節：二語習得理論與雙語教育內涵（含跨語言、多模態、鷹架與 CIRN 本土模式）、學習障礙學生之教學（定義、特徵困難與差異化／多感官／科技輔助等策略）、以及雙語教育與特教生相關研究（學障與其他障別、12 項輔助策略與 MAPP 策略）。"}, {"title": "文獻二：研究方法與信實度", "note": "採質性一對一半結構深度訪談（立意取樣＋滾雪球取樣），皆以國語進行並雙重錄音，搭配訪談札記與研究日誌。以鈕文英開放／焦點／主題三階段編碼，依 Lincoln & Guba 四指標執行六項信實度檢核，並通過倫理審查（202312HS001）。"}, {"title": "文獻二：研究對象（共 15 名）", "note": "共訪談 15 名參與者，三方各 5 名：普教雙語師 5 名來自 3 國小 2 國中（北 4 東 1），特教師 5 名與該 5 校對應，學障生 5 名來自其中 3 校（小四至國九），亞型全屬語文讀寫、閱讀與識字困難。"}, {"title": "文獻二：研究結果① 學習情形與輔導策略", "note": "學障生在低文字量藝能課表現積極，文字量大的學科挑戰高，進度快未即時翻譯時易走神，遇困難最依賴同儕。有效輔導策略包含多模態＋平板科技、差異化與鷹架、個別指導與多元／替代評量，以及資源教師、協同諮詢、合作問題解決三種普特合作模式。"}, {"title": "文獻二：研究結果② 師生感受與現場困境", "note": "學障生對雙語課整體正向、喜愛平板與有趣活動，但英語動機低且非常害怕個別點名提問。普特教師態度積極，但面臨 5 校僅 1 校邀特教共備（多數為局外人）、政策與評量模糊、雙語教材未到位，以及英文補救「灰色地帶」等困境。"}, {"title": "兩篇文獻綜合比較", "note": "羅峻豐（2022）為微觀單一個案、聚焦高英語流利者的自主動能與家庭鷹架；黃彩婷（2024）為三方多視角訪談、聚焦融合班語文型學障生。兩篇共同指向：語言學習成敗取決於環境鷹架、互動支持與適配教材。"}, {"title": "未來論文連結① 研究定位", "note": "連結我自身的碩士論文方向：身為國小資源班特教教師，擬採行動研究，探討「特教教師與生成式 AI 協作開發多感官漢字識寫字教材（HanziBuilder）」的設計與修正歷程，由兩篇文獻從特教需求與自主動能兩端支撐。"}, {"title": "未來論文連結② 語言學習的課綱", "note": "呈現 108 課綱語文領域（國語文、英語文）與《十二年國教特殊教育課程實施規範》四大向度調整。現場報告時可點擊下方「課綱串聯兩篇文獻與本研究」框框，展開滿版單獨聚焦向老師與同學說明核心串聯。"}, {"title": "未來論文連結③ 黃彩婷啟發（1/2）", "note": "黃彩婷（2024）前兩大直接啟發：一是學障生讀寫／識字亞型與母語讀寫地基（Cummins 觀點），國小穩固漢字識寫是面對多語環境的基石；二是證實多模態、平板輔具與步驟化鷹架能有效降低焦慮，呼應 HanziBuilder 設計。"}, {"title": "未來論文連結④ 黃彩婷啟發（2/2）", "note": "黃彩婷（2024）第三大啟發：直擊現場自編差異化教材耗時、品質把關難與特教工作量重的困境。透過生成式 AI 協作加速客製化產出，並保留特教教師的專業審查與迭代修正，讓特教教師從「局外人」轉化為「教材共創與專業顧問」。"}, {"title": "未來論文連結⑤ 羅峻豐啟發（1/2）", "note": "羅峻豐（2022）在理論與教材設計上的啟發：CDST 指出動能是互動湧現而非天生，因此 HanziBuilder 應設計可達成的「微成就階梯」破解習得無助感，並借鏡母語文化根基提醒，讓漢字識寫連結生活語境與趣味。"}, {"title": "未來論文連結⑥ 羅峻豐啟發（2/2）", "note": "羅峻豐（2022）在行動研究方法論上的借鏡：以時間軸歷程分析系統記錄 HanziBuilder 各版次設計、AI 提示詞調校與教師專業修正軌跡；運用 Braun & Clarke 主題分析六步驟提煉人機協作原則；並以三角檢證、同儕檢核與研究日誌把關信實度。"}, {"title": "結語與 Q&A", "note": "總結今天兩篇文獻：好的雙語與語文教育，既要點燃學習者的自主動能，更要為需要支持的學習障礙孩子搭起多感官的學習鷹架。謝謝聆聽，歡迎提問與指教！"}];
   const deck = document.getElementById('deck');
   const slides = [...document.querySelectorAll('.slide')];
   const counter = document.getElementById('counter'), bar = document.getElementById('progress');
